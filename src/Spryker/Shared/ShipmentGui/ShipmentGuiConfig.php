@@ -7,9 +7,9 @@
 
 namespace Spryker\Shared\ShipmentGui;
 
-use Spryker\Shared\Kernel\AbstractBundleConfig;
+use Spryker\Shared\Kernel\AbstractSharedConfig;
 
-class ShipmentGuiConfig extends AbstractBundleConfig
+class ShipmentGuiConfig extends AbstractSharedConfig
 {
     /**
      * Specification:
