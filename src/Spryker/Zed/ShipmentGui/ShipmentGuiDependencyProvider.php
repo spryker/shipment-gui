@@ -112,6 +112,8 @@ class ShipmentGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @throws \Spryker\Zed\ShipmentGui\Communication\Exception\MissingStoreRelationFormTypePluginException
      *
      * @return \Spryker\Zed\Kernel\Communication\Form\FormTypeInterface
@@ -138,6 +140,8 @@ class ShipmentGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @param \Spryker\Zed\Kernel\Container $container
      *
      * @throws \Spryker\Zed\ShipmentGui\Communication\Exception\MissingMoneyCollectionFormTypePluginException
@@ -220,6 +224,8 @@ class ShipmentGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\ShipmentGuiExtension\Dependency\Plugin\ShipmentOrderItemTemplatePluginInterface>
      */
     protected function getShipmentOrderItemTemplatePlugins(): array
