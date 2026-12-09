@@ -16,6 +16,10 @@
 
     {% for item in shipmentGroup.items %}
         {{ item.name }} ({{ item.sku }}) x {{ item.quantity }} = {{ item.unitPrice | money }}
+        {%- include '@ProductExperienceManagement/Partials/mail/order-item-customer-item-number.text.twig' ignore missing with {
+            orderItem: item,
+        } only %}
+
     {% endfor %}
 
 - - -

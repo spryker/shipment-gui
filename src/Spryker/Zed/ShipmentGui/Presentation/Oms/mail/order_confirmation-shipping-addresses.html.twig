@@ -25,7 +25,12 @@
     </tr>
         {% for item in shipmentGroup.items %}
         <tr>
-            <td>{{ item.name }} ({{ item.sku }}) x {{ item.quantity }} = {{ item.unitPrice | money }}</td>
+            <td>
+                {{ item.name }} ({{ item.sku }}) x {{ item.quantity }} = {{ item.unitPrice | money }}
+                {% include '@ProductExperienceManagement/Partials/mail/order-item-customer-item-number.html.twig' ignore missing with {
+                    orderItem: item,
+                } only %}
+            </td>
         </tr>
         {% endfor %}
     {% endfor %}
